@@ -1,0 +1,50 @@
+Bellow are steps of how to deploy and start instance locally from your machine. 
+
+
+1. start the Zeebe locally 
+2. Having BPMN process which is located in a your machine.
+3. Open a terminal and type :
+
+
+`zbctl  - - insecure deploy  Documents/workspace/CallActivity_oct_18.bpmn` 
+
+**- - insecure ** :used, to avoid any security issue 
+
+> It's always better to deploy and create the instance using another terminal then can follow the behaviour of the worker in another terminal. 
+
+response should look like this : 
+
+     {
+  "key": "2251799813688990",
+  "processes": [
+    {
+      "bpmnProcessId": "Process_11uvkjm",
+      "version": 1,
+      "processDefinitionKey": "2251799813688989",
+      "resourceName": "Documents/workspace/diagram_event.bpmn"
+    }
+  ]
+}
+
+
+4.  In order to create an instance of the deployed process we need a diagram or process ID which you can find when in response to the deployed diagram. 
+
+    "bpmnProcessId": "Process_11uvkjm",
+
+
+  
+   zbctl create - - insecure  instance Process_11uvkjm
+
+
+
+***Create multiple instances of the diagram***
+
+In order to create many instance of a diagram, we can just do it in a  loop  
+
+Use the following format of the loop in terminal 
+
+    for i in {1..500}
+do 
+zbctl create instance Process_ID_123
+Done 
+
