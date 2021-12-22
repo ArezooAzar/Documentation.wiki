@@ -37,7 +37,7 @@ response should look like this :
 
 
 
-***Create multiple instances of the diagram***
+*** How to start multiple instances of the diagram***
 
 In order to create many instance of a diagram, we can just do it in a  loop  
 
