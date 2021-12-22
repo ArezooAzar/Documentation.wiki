@@ -1,0 +1,42 @@
+Before start make sure you created a cluster and saved the client credential. then connect to the cluster.
+
+'''How to connect to cluster'''
+
+  source ~/Downloads/CamundaCloudMgmtAPI-Client-test-client.txt `
+
+
+'''How to check the status of cluster'''
+
+  zbctl status `
+
+Cluster size: 1
+Partitions count: 2
+Replication factor: 1
+Gateway version: unavailable
+Brokers:`
+  Broker 0 - zeebe-0.zeebe-broker-service.456637ef-8832-428b-a2a4-82b531b25635-zeebe.svc.cluster.local:26501
+    Version: unavailable
+    Partition 1 : Leader
+    Partition 2 : Leader
+
+
+
+'''How to deploy '''
+
+
+  zbctl  deploy  Documents/workspace/CallActivity_oct_18.bpmn
+
+'''How to start instance '''
+
+
+    zbctl create - - insecure  instance Process_Id
+
+'''How to run the worker '''
+
+  zbctl create worker name-of -worker --handler "echo {\"return\":\"Pong\"}"
+
+
+
+
+
+
