@@ -24,7 +24,7 @@ Brokers:`
 '''How to deploy '''
 
 
-  zbctl  deploy  Documents/workspace/CallActivity_oct_18.bpmn
+  zbctl  deploy  Documents/workspace/CallActivity.bpmn
 
 '''How to start instance '''
 
