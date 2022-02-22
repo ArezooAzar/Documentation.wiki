@@ -18,6 +18,7 @@ In order to have an access to GraphQL API, first need to have an token and then 
 * add the following json as body : 
 
 <pre><code> {
+"client_id": "client_id",
 "client_secret": "client_secret", 
 "audience": "tasklist.ultrawombat.com",
 "grant_type": "client_credentials" 
